@@ -10,6 +10,14 @@ export const auth = betterAuth({
   appName: "Gitenv",
   baseURL: "http://localhost:3000/",
   emailAndPassword: { enabled: true },
+  user:{additionalFields:{
+    timezone:{
+      type:"string",
+      required:false,
+      defaultValue:"UTC",
+      input: true
+    }
+  }},
   socialProviders: {
     github: {
       clientId: process.env.GITHUB_CLIENT_ID!,
