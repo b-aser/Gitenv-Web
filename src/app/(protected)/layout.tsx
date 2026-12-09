@@ -1,6 +1,8 @@
 import { Suspense } from "react";
 import { requireSession } from "@/lib/session";
 import NavBar from "@/components/NavBar";
+import { ThemeProvider } from "@/components/theme-provider";
+import { TooltipProvider } from "@/components/ui/tooltip";
 
 async function ProtectedGate({ children }: { children: React.ReactNode }) {
   await requireSession();
@@ -22,9 +24,18 @@ export default function ProtectedLayout({
         }
       >
         <ProtectedGate>
+          {/* <ThemeProvider
+          attribute="class"
+          defaultTheme="dark"
+          enableSystem
+          disableTransitionOnChange
+        > */}
           {/* NAV */}
           <NavBar />
-          <div className="flex w-1/2 mx-auto h-screen">{children}</div>
+          <main className="min-h-screen py-10">
+            <TooltipProvider>{children}</TooltipProvider>
+          </main>
+          {/* </ThemeProvider> */}
         </ProtectedGate>
       </Suspense>
     </div>
