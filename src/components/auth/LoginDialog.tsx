@@ -24,7 +24,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { signIn } from "@/lib/auth-client";
 import { toast } from "../ui/toast";
-import { Github } from "@thesvg/react";
+import { GithubBadge } from "@thesvg/react";
 import { AlertCircle, Eye, EyeOff, Loader2 } from "lucide-react";
 import {
   InputGroup,
@@ -197,7 +197,7 @@ export default function LoginDialog() {
                   onClick={() => handleSocial("github")}
                   disabled={isLoading}
                 >
-                  <Github className="h-6 w-6" />
+                  <GithubBadge className="h-6 w-6" />
                   Login with Github
                 </Button>
               </Field>

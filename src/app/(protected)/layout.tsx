@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import { requireSession } from "@/lib/session";
+import NavBar from "@/components/NavBar";
 
 async function ProtectedGate({ children }: { children: React.ReactNode }) {
   await requireSession();
@@ -20,7 +21,11 @@ export default function ProtectedLayout({
           </div>
         }
       >
-        <ProtectedGate>{children}</ProtectedGate>
+        <ProtectedGate>
+          {/* NAV */}
+          <NavBar />
+          <div className="flex w-1/2 mx-auto h-screen">{children}</div>
+        </ProtectedGate>
       </Suspense>
     </div>
   );
