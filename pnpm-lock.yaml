@@ -178,6 +178,9 @@ importers:
       '@base-ui/react':
         specifier: ^1.9.0
         version: 1.9.0(@date-fns/tz@1.5.0)(@types/react@19.3.3)(date-fns@4.4.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@dotenvx/next-env':
+        specifier: ^3.1.9
+        version: 3.1.9
       '@hookform/resolvers':
         specifier: ^7.0.12
         version: 7.0.12(@standard-schema/spec@1.1.0)(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.3)(react@19.3.1))(zod@4.6.7)
@@ -547,6 +550,9 @@ packages:
   '@dotenvx/dotenvx@1.75.1':
     resolution: {integrity: sha512-/BITOC9dmS/edY2zQwZNicQ059O6RKabtQfyEafV0nGtfYRNHYy1DIPiYVcov40+tob9hfmBnbR963dS+EQ1DQ==}
     hasBin: true
+
+  '@dotenvx/next-env@3.1.9':
+    resolution: {integrity: sha512-2dikJ466L2wym1LjV85y3vlC7eVPT4LEYYAyPitdsSp24YYjH7s5eLP0y71B50M8KhZUxSd7GSg7Cvm6lxuaKA==}
 
   '@dotenvx/primitives@0.8.0':
     resolution: {integrity: sha512-VYJy0uhFm9zTJ1TxBaW/pA8bjbOM/OttaNMwZ1RHG4JKyRG7DhSdiqD1ipQoAyoD22olUtxbP78W9xY3Wd11bg==}
@@ -4739,6 +4745,8 @@ snapshots:
       undici: 7.30.5
       which: 4.0.0
       yocto-spinner: 1.2.2
+
+  '@dotenvx/next-env@3.1.9': {}
 
   '@dotenvx/primitives@0.8.0': {}
 
