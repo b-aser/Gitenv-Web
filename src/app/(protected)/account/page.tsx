@@ -92,21 +92,6 @@ export default function AccountPage() {
                 </Avatar>
                 <div className="absolute top-3/4 right-0 ">
                   {user.data?.user.emailVerified ? (
-                    // <HoverCard>
-                    //   <HoverCardTrigger
-                    //     delay={10}
-                    //     closeDelay={100}
-                    //     render={<MailCheck />}
-                    //   />
-                    //   <HoverCardContent
-                    //     side="left"
-                    //     className="flex gap-0.5 items-center w-46"
-                    //   >
-                    //     <CircleCheck className="size-3" />
-                    //     <div className="">Your email is verified</div>
-                    //   </HoverCardContent>
-                    // </HoverCard>
-
                     <Tooltip>
                       <TooltipTrigger>
                         <MailCheck />
@@ -117,20 +102,6 @@ export default function AccountPage() {
                       </TooltipContent>
                     </Tooltip>
                   ) : (
-                    // <HoverCard>
-                    //   <HoverCardTrigger
-                    //     delay={10}
-                    //     closeDelay={100}
-                    //     render={<MailQuestionMark />}
-                    //   />
-                    //   <HoverCardContent
-                    //     align="center"
-                    //     className="flex gap-0.5 items-center w-46"
-                    //   >
-                    //     <CircleX className="size-3" />
-                    //     <div className="">Your email is not verified</div>
-                    //   </HoverCardContent>
-                    // </HoverCard>
                     <Tooltip>
                       <TooltipTrigger>
                         <MailQuestionMark />
@@ -184,14 +155,14 @@ export default function AccountPage() {
                     <TableRow key={t.id} className="border-0 hover:bg-accent">
                       <TableCell className="px-5 py-4">
                         <Link
-                          href={`/teams/${t.id}`}
+                          href={`/teams/${t.slug}`}
                           className="flex items-center gap-4"
                         >
                           <span className="grid size-10 place-items-center rounded-sm  text-sm ">
                             {getInitials(t.name)}
                           </span>
                           <span className="flex-1 truncate font-mono text-lg uppercase tracking-wider">
-                            {t.name}
+                            {t.slug.toUpperCase()}
                           </span>
                           {role && (
                             <Badge

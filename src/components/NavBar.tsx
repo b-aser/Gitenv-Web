@@ -86,6 +86,10 @@ export default function NavBar() {
             </span>
           </Link>
 
+          </div>
+
+        {/* centered team switcher */}
+        <div className="flex min-w-2 justify-between items-center gap-5">
           <DropdownMenu>
             <DropdownMenuTrigger
               render={
@@ -123,10 +127,7 @@ export default function NavBar() {
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>
-        </div>
-
-        {/* centered team switcher */}
-        <div className="flex min-w-0 justify-center">
+        
           <DropdownMenu>
             <DropdownMenuTrigger
               className={cn(
@@ -154,7 +155,7 @@ export default function NavBar() {
                   Teams
                 </span>
                 <Link
-                  href="/organaization"
+                  href="/new/team"
                   className={cn(
                     buttonVariants({ variant: "outline", size: "sm" }),
                     "font-mono text-xs font-semibold",
@@ -207,6 +208,8 @@ export default function NavBar() {
               </div>
             </DropdownMenuContent>
           </DropdownMenu>
+
+          <Badge variant="outline">Free</Badge>
         </div>
 
         {/* user */}
